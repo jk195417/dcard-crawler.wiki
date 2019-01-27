@@ -14,5 +14,5 @@
 1. 安裝 Terminator
 2. 安裝 Oh My Zsh
 3. 安裝 Gitkraken
-4. 安裝 vscode
+4. 安裝 Visual Studio Code
 
