@@ -1,7 +1,7 @@
 # 建立實驗環境
 
 1. 安裝 Ubuntu 18.04 LST
-2. 安裝 GPU driver
+2. 安裝 Nvidia GPU Driver
 3. 安裝 Python
 4. 安裝 TensorFlow
 5. 安裝 Ruby
