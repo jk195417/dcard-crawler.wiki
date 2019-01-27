@@ -1,0 +1,7 @@
+# 建立實驗環境
+
+1. [安裝 Ubuntu 18.04.1 LTS](https://github.com/jk195417/dcard-crawler/wiki/%E5%AE%89%E8%A3%9D-Ubuntu-18.04.1-LTS)
+2. [安裝 Nvidia GPU Driver](https://github.com/jk195417/dcard-crawler/wiki/%E5%AE%89%E8%A3%9D-Nvidia-GPU-Driver)
+3. [安裝 Python 3.6](https://github.com/jk195417/dcard-crawler/wiki/%E5%AE%89%E8%A3%9D-Python-3.6)
+4. [安裝 TensorFlow 1.12](https://github.com/jk195417/dcard-crawler/wiki/%E5%AE%89%E8%A3%9D-TensorFlow-1.12)
+5. [安裝 Ruby 2.6](https://github.com/jk195417/dcard-crawler/wiki/%E5%AE%89%E8%A3%9D-Ruby-2.6)
