@@ -12,8 +12,7 @@
 # 建立開發環境 (Optional)
 
 1. 安裝 Terminator
-2. 安裝 zsh
-3. 安裝字型
+2. 安裝 Oh My Zsh
 4. 安裝 Gitkraken
 5. 安裝 vscode
 
