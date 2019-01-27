@@ -1,5 +1,3 @@
-# 安裝 Postgres 11
-
 建立檔案 /etc/apt/sources.list.d/pgdg.list 把 Postgres  的 repository 加入 apt 的來源中：
 
 ```sh
