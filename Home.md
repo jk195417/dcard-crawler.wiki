@@ -6,7 +6,7 @@
 4. [安裝 TensorFlow 1.12](https://github.com/jk195417/dcard-crawler/wiki/%E5%AE%89%E8%A3%9D-TensorFlow-1.12)
 5. [安裝 Ruby 2.6](https://github.com/jk195417/dcard-crawler/wiki/%E5%AE%89%E8%A3%9D-Ruby-2.6)
 6. [安裝 Postgres 11](https://github.com/jk195417/dcard-crawler/wiki/%E5%AE%89%E8%A3%9D-Postgres-11)
-7. 安裝 Redis 5
+7. 安裝 Redis
 8. dcard_crawler
 
 # 建立開發環境 (Optional)
