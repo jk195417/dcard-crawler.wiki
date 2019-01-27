@@ -25,7 +25,21 @@ sudo apt-get install libpq-dev
 
 # 設定
 
+幫 linux user postgres 建立密碼：
 
+```sh
+sudo passwd postgres
+```
+
+於 Postgres 建立新使用者與新資料庫給自己的 linux user(以我的 aaron 為例)：
+
+```sh
+# 切換成 linux user postgres 執行 createuser
+# 詳見 https://www.postgresql.org/docs/current/app-createuser.html
+sudo -u postgres createuser -P -s -e aaron
+# 再回到 linux user aaron 建立一個 aaron 的資料庫
+createdb aaron
+```
 
 # 服務啟用與停用
 
