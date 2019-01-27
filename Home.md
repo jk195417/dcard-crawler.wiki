@@ -1,6 +1,6 @@
 # 建立實驗環境
 
-1. 安裝 Ubuntu 18.04 LST
+1. 安裝 Ubuntu 18.04.1 LTS
 2. 安裝 Nvidia GPU Driver
 3. 安裝 Python 3.6
 4. 安裝 TensorFlow 1.12
