@@ -6,7 +6,7 @@
 4. 安裝 TensorFlow
 5. 安裝 Ruby
 6. 安裝 Postgres
-7. 安裝 redis
+7. 安裝 Redis
 8. dcard_crawler
 
 # 建立開發環境 (Optional)
