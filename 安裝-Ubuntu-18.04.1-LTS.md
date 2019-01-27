@@ -8,3 +8,9 @@
 sudo apt update
 sudo apt upgrade
 ```
+
+安裝常用套件：
+
+```sh
+sudo apt-get install curl ca-certificates git gnupg2
+```
