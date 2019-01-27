@@ -2,7 +2,7 @@
 
 1. 安裝 Ubuntu 18.04 LST
 2. 安裝 Nvidia GPU Driver
-3. 安裝 Python
+3. 安裝 Python 3
 4. 安裝 TensorFlow
 5. 安裝 Ruby
 6. 安裝 Postgres
