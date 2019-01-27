@@ -13,6 +13,6 @@
 
 1. 安裝 Terminator
 2. 安裝 Oh My Zsh
-4. 安裝 Gitkraken
-5. 安裝 vscode
+3. 安裝 Gitkraken
+4. 安裝 vscode
 
