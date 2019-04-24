@@ -1,4 +1,4 @@
-當前的 TensorFlow 版本為 1.12，只支援 CUDA 9.0，當前 CUDA 9.0 的 cuDNN 版本為 7.4.2。
+當前的 TensorFlow 版本為 1.12.0，只支援 CUDA 9.0，當前 CUDA 9.0 的 cuDNN 版本為 7.4.2。
 
 # 安裝 CUDA
 
