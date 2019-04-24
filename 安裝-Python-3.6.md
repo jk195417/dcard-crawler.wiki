@@ -1,5 +1,3 @@
-見 https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/
-
 原則上，Ubuntu 18.04.1 LTS 已經內建 Python 3 了，保險起見先檢查一下：
 
 ```sh
@@ -43,3 +41,5 @@ source ~/python3_virtual_environments/dcard_crawler/bin/activate
 # 關閉
 deactivate
 ```
+
+想安裝 python 3.7 者見 https://linuxize.com/post/how-to-install-python-3-6-on-ubuntu-18-04/
