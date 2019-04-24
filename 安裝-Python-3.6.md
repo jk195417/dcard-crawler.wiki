@@ -42,4 +42,4 @@ source ~/python3_virtual_environments/dcard_crawler/bin/activate
 deactivate
 ```
 
-想安裝 python 3.7 者見 https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/
+想安裝 python 3.7 者見 https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/ 與 https://jcutrer.com/linux/upgrade-python37-ubuntu1810
