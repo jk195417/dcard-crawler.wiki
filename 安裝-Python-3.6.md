@@ -1,3 +1,5 @@
+見 https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/
+
 原則上，Ubuntu 18.04.1 LTS 已經內建 Python 3 了，保險起見先檢查一下：
 
 ```sh
